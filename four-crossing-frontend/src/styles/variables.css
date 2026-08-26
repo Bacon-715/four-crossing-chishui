@@ -1,0 +1,151 @@
+/* 四渡赤水时序知识图谱系统 - CSS变量定义 */
+/* 革命历史主题配色 */
+
+:root {
+  /* ========== 革命历史主题配色 ========== */
+  --primary: #c41e3a;              /* 革命红 */
+  --primary-dark: #8b0000;          /* 深红 */
+  --primary-light: #dc143c;         /* 亮红 */
+  --primary-glow: rgba(196, 30, 58, 0.3);
+
+  --secondary: #1a237e;             /* 军蓝 */
+  --secondary-dark: #0d1442;         /* 深蓝 */
+  --secondary-light: #3949ab;       /* 亮蓝 */
+
+  --accent-gold: #d4af37;           /* 金色点缀 */
+  --accent-gold-light: #ffd700;
+  --accent-cream: #f5f5dc;          /* 米色背景 */
+
+  /* ========== 档案风格配色 ========== */
+  --paper: #f4ece1;                 /* 档案纸色 */
+  --paper-dark: #e8dcc8;            /* 旧纸色 */
+  --paper-light: #faf8f3;           /* 浅档案纸 */
+  --ink: #2c1810;                  /* 墨色 */
+  --ink-light: #5c4030;            /* 浅墨色 */
+  --red-stamp: #c41e3a;            /* 印章红 */
+  --blue-stamp: #1a237e;           /* 印章蓝 */
+
+  /* ========== 地图配色 ========== */
+  --map-land: #8b7355;             /* 山地 */
+  --map-water: #4a90a4;            /* 水域 */
+  --map-route-red: #c41e3a;        /* 红军路线 */
+  --map-route-blue: #1a237e;       /* 国军路线 */
+  --map-bg: #2d2a24;               /* 地图背景 */
+
+  /* ========== 史料等级颜色 ========== */
+  --grade-a: #2e7d32;              /* A级-绿色-原始档案 */
+  --grade-a-bg: #e8f5e9;
+  --grade-b: #1565c0;              /* B级-蓝色-官方汇编 */
+  --grade-b-bg: #e3f2fd;
+  --grade-c: #e65100;              /* C级-橙色-日记 */
+  --grade-c-bg: #fff3e0;
+  --grade-d: #bf360c;              /* D级-深橙-回忆录 */
+  --grade-d-bg: #fbE9e7;
+  --grade-e: #c62828;              /* E级-红色-二手研究 */
+  --grade-e-bg: #ffebee;
+
+  /* ========== 状态色 ========== */
+  --success: #2e7d32;
+  --success-bg: #e8f5e9;
+  --warning: #f57c00;
+  --warning-bg: #fff3e0;
+  --danger: #c62828;
+  --danger-bg: #ffebee;
+  --info: #0288d1;
+  --info-bg: #e1f5fe;
+
+  /* ========== 文字色 ========== */
+  --text-primary: #212121;
+  --text-secondary: #616161;
+  --text-disabled: #9e9e9e;
+  --text-inverse: #fafafa;
+  --text-accent: #c41e3a;
+
+  /* ========== 背景色 ========== */
+  --primary-bg: #faf9f7;
+  --bg-primary: #faf9f7;
+  --bg-secondary: #f5f3ef;
+  --bg-tertiary: #ebe8e0;
+  --bg-dark: #1a1814;
+  --bg-card: #ffffff;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+
+  /* ========== 边框色 ========== */
+  --border-light: #e0dcd4;
+  --border-medium: #c5c0b5;
+  --border-dark: #8b8680;
+
+  /* ========== 阴影 ========== */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.15);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.2);
+  --shadow-card: 0 2px 8px rgba(44, 24, 16, 0.12);
+  --shadow-inset: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  /* ========== 圆角 ========== */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ========== 间距 ========== */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* ========== 字体 ========== */
+  --font-serif: "Noto Serif SC", "SimSun", "STSong", serif;
+  --font-sans: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-document: "STKaiti", "KaiTi", "楷体", serif;
+
+  /* ========== 字号 ========== */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 30px;
+  --text-4xl: 36px;
+
+  /* ========== 行高 ========== */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  /* ========== 动画 ========== */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* ========== Z-Index ========== */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+
+  /* ========== 布局 ========== */
+  --header-height: 64px;
+  --sidebar-width: 240px;
+  --sidebar-collapsed: 64px;
+}
+
+/* 暗色主题变量 */
+[data-theme="dark"] {
+  --bg-primary: #1a1814;
+  --bg-secondary: #252220;
+  --bg-tertiary: #302d28;
+  --bg-card: #252220;
+  --text-primary: #f5f3ef;
+  --text-secondary: #a09a90;
+  --border-light: #3d3a35;
+  --border-medium: #4d4a44;
+}

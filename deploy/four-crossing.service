@@ -1,0 +1,22 @@
+[Unit]
+Description=Four Crossing Chishui API
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/four-crossing/backend
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=-/opt/four-crossing/backend/.env
+ExecStart=/opt/four-crossing/backend/.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8001
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/four-crossing/backend/data
+
+[Install]
+WantedBy=multi-user.target

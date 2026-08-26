@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# Env
+.env
+
+# Runtime state and local smoke-test logs
+four-crossing-backend/data/app_state.db*
+four-crossing-backend/data/embeddings/
+four-crossing-backend/data/model_cache/
+four-crossing-backend/data/archives/
+four-crossing-backend/data/knowledge_graph*.db
+four-crossing-backend/data/knowledge_graph*.json
+.runtime/
+*-smoke.log
+*-smoke.err.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,534 @@
+/* 四渡赤水时序知识图谱系统 - 基础样式 */
+
+/* ========== 字体定义（使用系统字体，避免Google Fonts国内不可用） ========== */
+/* 如需在线字体，可替换为国内CDN镜像 */
+
+/* ========== 重置样式 ========== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  min-height: 100vh;
+}
+
+/* ========== 链接 ========== */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+/* ========== 标题 ========== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  color: var(--text-primary);
+}
+
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl); }
+h5 { font-size: var(--text-lg); }
+h6 { font-size: var(--text-base); }
+
+/* ========== 段落 ========== */
+p {
+  margin-bottom: var(--space-md);
+}
+
+/* ========== 列表 ========== */
+ul, ol {
+  padding-left: var(--space-lg);
+}
+
+li {
+  margin-bottom: var(--space-xs);
+}
+
+/* ========== 图片 ========== */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ========== 按钮 ========== */
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--text-inverse);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background: var(--secondary);
+  color: var(--text-inverse);
+}
+
+.btn-secondary:hover {
+  background: var(--secondary-dark);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: var(--text-inverse);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.btn-ghost:hover {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ========== 输入框 ========== */
+.input {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--text-base);
+  font-family: inherit;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-glow);
+}
+
+.input::placeholder {
+  color: var(--text-disabled);
+}
+
+textarea.input {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* ========== 卡片 ========== */
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+}
+
+.card-header {
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--border-light);
+  background: var(--bg-secondary);
+}
+
+.card-body {
+  padding: var(--space-lg);
+}
+
+.card-footer {
+  padding: var(--space-md) var(--space-lg);
+  border-top: 1px solid var(--border-light);
+  background: var(--bg-secondary);
+}
+
+/* ========== 档案卡片 ========== */
+.document-card {
+  background: linear-gradient(135deg, var(--paper), var(--paper-dark));
+  border: 1px solid rgba(44, 24, 16, 0.3);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+}
+
+.document-card::before {
+  content: "📜";
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  font-size: 20px;
+  background: var(--paper);
+  padding: 0 4px;
+  border-radius: var(--radius-sm);
+}
+
+/* ========== 标签 ========== */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: var(--text-xs);
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.tag-primary {
+  background: var(--primary);
+  color: var(--text-inverse);
+}
+
+.tag-gold {
+  background: var(--accent-gold);
+  color: var(--ink);
+}
+
+/* ========== 史料等级标签 ========== */
+.grade-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.grade-A {
+  background: var(--grade-a-bg);
+  color: var(--grade-a);
+  border: 1px solid var(--grade-a);
+}
+
+.grade-B {
+  background: var(--grade-b-bg);
+  color: var(--grade-b);
+  border: 1px solid var(--grade-b);
+}
+
+.grade-C {
+  background: var(--grade-c-bg);
+  color: var(--grade-c);
+  border: 1px solid var(--grade-c);
+}
+
+.grade-D {
+  background: var(--grade-d-bg);
+  color: var(--grade-d);
+  border: 1px solid var(--grade-d);
+}
+
+.grade-E {
+  background: var(--grade-e-bg);
+  color: var(--grade-e);
+  border: 1px solid var(--grade-e);
+}
+
+/* ========== 可信度条 ========== */
+.confidence-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.confidence-track {
+  flex: 1;
+  height: 8px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.confidence-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--success), var(--accent-gold));
+  border-radius: var(--radius-full);
+  transition: width var(--transition-normal);
+}
+
+.confidence-value {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--success);
+  min-width: 40px;
+  text-align: right;
+}
+
+/* ========== 警示框 ========== */
+.warning-banner {
+  background: var(--warning-bg);
+  border: 1px solid var(--warning);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.warning-banner::before {
+  content: "⚠️";
+  font-size: var(--text-lg);
+}
+
+.warning-text {
+  color: var(--warning);
+  font-size: var(--text-sm);
+}
+
+.speculation-banner {
+  background: var(--danger-bg);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--danger);
+  font-size: var(--text-sm);
+}
+
+.speculation-banner::before {
+  content: "⚡";
+  font-size: var(--text-lg);
+}
+
+/* ========== 档案原文区块 ========== */
+.original-text {
+  background: var(--paper-light);
+  border: 1px dashed var(--map-land);
+  padding: var(--space-lg);
+  font-family: var(--font-document);
+  font-size: var(--text-base);
+  line-height: 2;
+  position: relative;
+  border-radius: var(--radius-md);
+  color: var(--ink);
+}
+
+.original-text::before {
+  content: "档案原文";
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  background: var(--paper-light);
+  padding: 0 var(--space-sm);
+  color: var(--map-land);
+  font-size: var(--text-xs);
+  font-family: var(--font-sans);
+}
+
+/* ========== 红军/国军区分 ========== */
+.faction-red {
+  color: var(--primary);
+  border-left: 3px solid var(--primary);
+  padding-left: var(--space-sm);
+}
+
+.faction-blue {
+  color: var(--secondary);
+  border-left: 3px solid var(--secondary);
+  padding-left: var(--space-sm);
+}
+
+.faction-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.faction-dot.red {
+  background: var(--primary);
+}
+
+.faction-dot.blue {
+  background: var(--secondary);
+}
+
+/* ========== 滚动条 ========== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-medium);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-dark);
+}
+
+/* ========== 工具类 ========== */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+.p-sm { padding: var(--space-sm); }
+.p-md { padding: var(--space-md); }
+.p-lg { padding: var(--space-lg); }
+.m-sm { margin: var(--space-sm); }
+.m-md { margin: var(--space-md); }
+.m-lg { margin: var(--space-lg); }
+.text-center { text-align: center; }
+.text-sm { font-size: var(--text-sm); }
+.text-lg { font-size: var(--text-lg); }
+.font-serif { font-family: var(--font-serif); }
+.font-bold { font-weight: 600; }
+.text-muted { color: var(--text-secondary); }
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ========== 布局容器 ========== */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.page {
+  min-height: calc(100vh - var(--header-height));
+  padding: var(--space-lg);
+}
+
+/* ========== 动画 ========== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-fadeIn { animation: fadeIn var(--transition-normal); }
+.animate-slideUp { animation: slideUp var(--transition-normal); }
+.animate-pulse { animation: pulse 2s infinite; }
+
+/* ========== 加载状态 ========== */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-xl);
+  color: var(--text-secondary);
+}
+
+.loading-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--border-light);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ========== 空状态 ========== */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2xl);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.empty-state-icon {
+  font-size: 48px;
+  margin-bottom: var(--space-md);
+  opacity: 0.5;
+}
+
+.empty-state-text {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-sm);
+}
+
+.empty-state-hint {
+  font-size: var(--text-sm);
+}
